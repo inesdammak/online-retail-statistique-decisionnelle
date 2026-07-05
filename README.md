@@ -3,14 +3,8 @@
 Projet de groupe réalisé dans le cadre de la matière **Statistique Décisionnelle**
 — MSc 2 Manager in Data Marketing (INSEEC).
 
-## 👥 Équipe (Groupe 4)
-
-- Youssef LACHIBI
-- Amal ZOUAOUI
-- Hamza AZGAR
-- Manel FRIKHA
-- Ines DAMMAK
-- Amine NIDMHAN
+## 👥 Équipe
+- Ines DAMMAK | Youssef LACHIBI | Amal ZOUAOUI | Hamza AZGAR | Manel FRIKHA | Amine NIDMHAN
 
 ## 🎯 Contexte
 
